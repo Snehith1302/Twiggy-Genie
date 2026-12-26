@@ -1,0 +1,51 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "lint:client": "tsc --noEmit",
+    "lint:server": "tsc -p tsconfig.server.json --noEmit",
+    "db:seed": "tsx server/db/seed.ts",
+    "db:verify": "tsx server/db/verifySeed.ts",
+    "test:phase2": "tsx --test server/tests/phase2.test.ts",
+    "test:phase3": "tsx --test server/tests/phase3.mcp.test.ts",
+    "test:phase4": "tsx --test server/tests/phase4.gemini.test.ts",
+    "test:phase6": "tsx --test server/tests/phase6.e2e-security.test.ts",
+    "eval:intents": "tsx server/eval/runIntentsEval.ts",
+    "eval:intents:live": "tsx server/eval/runIntentsEval.ts --live",
+    "api:dev": "tsx server/index.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "@types/express": "^4.17.21"
+  }
+}

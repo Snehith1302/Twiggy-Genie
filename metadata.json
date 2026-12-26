@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Order food conversationally from any AI assistant over Streamable HTTP MCP, with allergy-safe backend validation, live cart management, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

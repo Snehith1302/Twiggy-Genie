@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+!data/twiggy_genie_v1/*.json
+!data/twiggy_genie_v1/README.md
+
